@@ -2,16 +2,6 @@
 
 Full-Stack boilerplate (Sequelize, Express, React, Node.js)
 
-### Features
+### [Features](https://github.com/Baterka/sern-boilerplate/wiki/Features)
   
-### Getting Started
-
-- Clone repository
-- Edit `src/server/config.js`
-- Start your database
-- Finally run those commands:
-```
-npm install
-npm run dev (development)
-npm start (production)
-````
+### [Installation](https://github.com/Baterka/sern-boilerplate/wiki/Installation)
